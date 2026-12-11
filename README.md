@@ -7,7 +7,7 @@ An interactive profile presented as an airline check-in and cabin experience, th
 - **Flight EU-001 check-in** — pick a boarding pass (Recruiter / Executive / Tech & AI) and the seatback content adapts to that audience.
 - **Route network** — Calgary to Toronto, Doha, Dubai, and Riyadh.
 - **Six aviation analytics domains** — finance and treasury, fleet and MRO, operations, commercial, people, and enterprise data platforms.
-- **Eight filterable projects** — Enterprise Aviation Control Tower, Airline Treasury Command Center, Crew Reserve & Fatigue-Risk Planner, AeroStrat Analytics, flight-data ingestion frameworks, fleet intelligence pipelines, Gmail relationship intelligence, and an AI experimentation lab, with live-demo and GitHub links.
+- **Nine filterable projects** — Enterprise Aviation Control Tower, Airline Treasury Command Center, Crew Reserve & Fatigue-Risk Planner, AeroStrat Analytics, StratFlow EPMO, flight-data ingestion frameworks, fleet intelligence pipelines, Gmail relationship intelligence, and an AI experimentation lab, with live-demo and GitHub links.
 - **Architecture and toolkit** — reference data/AI platform architecture and the delivery stack.
 - **Copyable profile summary** for quick sharing.
 
