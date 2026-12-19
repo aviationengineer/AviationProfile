@@ -28,4 +28,4 @@ st.markdown(
 )
 
 html = (Path(__file__).parent / "index.html").read_text(encoding="utf-8")
-components.html(html, height=2400, scrolling=True)
+components.html(html, height=2750, scrolling=True)
